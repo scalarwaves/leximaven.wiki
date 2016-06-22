@@ -1,5 +1,3 @@
-## Home
-
 Leximaven is a command line tool for fetching information about words. It pretty prints the results in the terminal, and it can also export the results to [CSON](https://github.com/bevry/cson), JSON, [noon](https://github.com/monsterkodi/noon), Plist, XML, and YAML.
 
 ### Table of Contents

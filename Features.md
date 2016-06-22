@@ -1,5 +1,3 @@
-### Features
-
 - [Extensible](https://github.com/drawnepicenter/leximaven/wiki/New-APIs)
 - [Maps of word info](https://github.com/drawnepicenter/leximaven/wiki/Wordmap)
 - Configuration file in your home directory called `.leximaven.noon`

@@ -1,5 +1,3 @@
-### Wordmaps
-
 Printing the output of each Leximaven command in succession is a feature I call wordmaps. The command `leximaven map ubiquity` will get acronyms, anagrams, definitions, etymologies, examples, hyphenation, info, portmanteaus, pronunciations, related words, rhymes, and urban definitions for the word "ubiquity" all at once. For simplicity's sake, the map command does not serialize the data to file. If you want your results serialized, make a simple shell script like the following:
 
 ```shell

@@ -1,8 +1,7 @@
-### Completion
 
 #### Bash instructions
 
-Run `leximaven comp >> ~/.bashrc`, then `source ~/.bashrc` to enable completion for leximaven commands and options.
+Run `leximaven comp >> ~/.bashrc`, then `source ~/.bashrc` to enable shell completion for leximaven commands and options.
 
 #### Zsh instructions
 

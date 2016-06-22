@@ -1,5 +1,3 @@
-### New APIs
-
 Adding new APIs to Leximaven is pretty straightforward. Look at the docs for [yargs](https://github.com/yargs/yargs) to understand the module format. Urban Dictionary has the simplest API, so it's a good example of how to implement a new module:
 
 ```javascript

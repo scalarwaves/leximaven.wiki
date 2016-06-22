@@ -1,5 +1,3 @@
-### Configuration
-
 Leximaven can get and set values in the configuration file once it's been initialized. Leximaven uses the [dotty](https://github.com/deoxxa/dotty) library to allow dot notation for nested values. See the [FAQ](https://github.com/drawnepicenter/leximaven/wiki/FAQ) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
 
 Leximaven command: config

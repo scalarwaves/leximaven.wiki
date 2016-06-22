@@ -1,5 +1,3 @@
-### Datamuse
-
 Datamuse powers Onelook. It defines a query syntax for conditions which are described below. Follow URL parameter syntax (ml=word+or+phrase&) and join multi-word conditions with+plus+signs. See [Datamuse](http://www.datamuse.com/api/) for detailed API info.
 
 #### Hard Constraints

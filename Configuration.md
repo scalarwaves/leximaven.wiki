@@ -34,7 +34,6 @@ Rate limits are as follows:
 - Onelook - 10,000/day
 - Rhymebrain - 350/hour
 - Wordnik - 15,000/hour
-- Wordsapi - 2500/day
 
 For these services, Leximaven automatically handles these limits through the hardcoded **date** section of the config file. Timestamps are initialized during **config init**. In addition to notifying you of the remaining requests and each reset, an error will be thrown if:
 

@@ -3,5 +3,5 @@
 - Leximaven tries to have sensible defaults so that you can get interesting results without having to use flags. Most of the time you can just run the command with a query.
 - Using the -h/--help flag with a command will also list default values for each flag.
 - Mostly CLI defaults are based on the API's defaults. In a few cases (like the WLMI option for Wordnik's bi-gram phrases) I based the default on my experimentation with the API.
-- The **date** section of Datamuse, Onelook, Rhymebrain, Wordnik, and WordsAPI is hardcoded defaults used for rate-limiting.
+- The **date** section of Datamuse, Onelook, Rhymebrain, and Wordnik is hardcoded defaults used for rate-limiting.
 - Find what works for you and use the configuration system to override the built-in defaults.

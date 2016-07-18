@@ -1,4 +1,4 @@
-Please refer to CLI documentation or Wordnik's [developer docs](http://developer.wordnik.com/docs.html) for details. Wordnik is used to fetch definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies.
+Please refer to CLI documentation or Wordnik's [developer docs](http://developer.wordnik.com/docs.html) for details. Wordnik is used to fetch definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies. Requests are limited to 15,000/hour.
 
 Leximaven command: **wordnik**
 

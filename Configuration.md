@@ -24,4 +24,19 @@ By default, the **merge** option is set to *true*, so CLI flags will be merged w
 
 #### Editing
 
-Refer to the [noon](https://github.com/monsterkodi/noon) syntax guide. When editing the configuration file manually, please remember that empty strings are denoted by two pipes: || and 2 or more spaces separate keys from values. Right now the configuration file is simple, but it could become more complex as Leximaven evolves.
+Refer to the [noon](https://github.com/monsterkodi/noon) syntax guide. When editing the configuration file manually, please remember that empty strings are denoted by two pipes: || and 2 or more spaces separate keys from values.
+
+#### API Rate Limiting
+
+Rate limits are as follows:
+
+- Datamuse - 100000/day
+- Onelook - 10,000/day
+- Rhymebrain - 350/hour
+- Wordnik - 15,000/hour
+- Wordsapi - 2500/day
+
+For these services, Leximaven automatically handles these limits through the hardcoded **date** section of the config file. Timestamps are initialized during **config init**. In addition to notifying you of the remaining requests and each reset, an error will be thrown if:
+
+- Attempting to set these values with **config set**
+- Using a command when limit has been reached

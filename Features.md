@@ -13,3 +13,4 @@
 - Definitions from [Urban Dictionary](http://www.urbandictionary.com)
 - Definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies from [Wordnik](http://www.wordnik.com)
 - Anagrams from [Wordsmith](http://www.wordsmith.org/anagram/advanced.html)
+- Automatic rate-limiting for Datamuse, Onelook, Rhymebrain, Wordnik, and WordsAPI

@@ -1,4 +1,11 @@
-Datamuse powers Onelook. It defines a query syntax for conditions which are described below. Follow URL parameter syntax (ml=word+or+phrase&) and join multi-word conditions with+plus+signs. See [Datamuse](http://www.datamuse.com/api/) for detailed API info.
+Datamuse powers Onelook. It defines a query syntax for conditions which are described below. Follow URL parameter syntax (ml=word+or+phrase&) and join multi-word conditions with+plus+signs. See [Datamuse](http://www.datamuse.com/api/) for detailed API info. Requests are limited to 100,000/day.
+
+Leximaven command: **dmuse**
+
+Leximaven subcommands:
+- **get** Datamuse query
+- **info** Datamuse metrics and API usage
+
 
 #### Hard Constraints
 

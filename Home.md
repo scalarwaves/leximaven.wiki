@@ -13,6 +13,7 @@ Leximaven is a command line tool for fetching information about words. It pretty
 - [Features](https://github.com/drawnepicenter/leximaven/wiki/Features)
 - [New APIs](https://github.com/drawnepicenter/leximaven/wiki/New-APIs)
 - [Onelook](https://github.com/drawnepicenter/leximaven/wiki/Onelook)
+- [Rate limiting](https://github.com/drawnepicenter/leximaven/wiki/Rate-limiting)
 - [Rhymebrain](https://github.com/drawnepicenter/leximaven/wiki/Rhymebrain)
 - [Themes](https://github.com/drawnepicenter/leximaven/wiki/Themes)
 - [Urban Dictionary](https://github.com/drawnepicenter/leximaven/wiki/Urban-Dictionary)

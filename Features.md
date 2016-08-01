@@ -3,7 +3,8 @@
 - Configuration file in your home directory called `.leximaven.noon`
 - Access configuration settings by passing commands, setting flags, or just editing the configuration file manually
 - Sensible command line defaults and aliases
-- Parse JSON & XML APIs with [needle](https://github.com/tomas/needle) & [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js)
+- XML parsing and building with [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js)
+- In-memory caching and other neat features handled by [good-guy-http](https://github.com/Schibsted-Tech-Polska/good-guy-http), which is based on [request](https://github.com/request/request)
 - Scrape websites with [x-ray](https://github.com/lapwinglabs/x-ray)
 - Save data to [CSON](https://github.com/bevry/cson), JSON, [noon](https://github.com/monsterkodi/noon), Plist, XML, and YAML
 - Acronyms and Dewey Decimal Classification codes from [Acronym Server](http://acronyms.silmaril.ie)
@@ -13,4 +14,4 @@
 - Definitions from [Urban Dictionary](http://www.urbandictionary.com)
 - Definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies from [Wordnik](http://www.wordnik.com)
 - Anagrams from [Wordsmith](http://www.wordsmith.org/anagram/advanced.html)
-- Automatic rate-limiting for Datamuse, Onelook, Rhymebrain, Wordnik, and WordsAPI
+- Automatic rate-limiting for Datamuse, Onelook, Rhymebrain, and Wordnik

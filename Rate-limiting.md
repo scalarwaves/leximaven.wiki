@@ -12,4 +12,6 @@ For these services, Leximaven automatically handles these limits through the har
 - Attempting to set these values with **config set**
 - Using a command when limit has been reached
 
+You can turn off the per-command countdown of remaining requests by setting the **usage** option to *false*.
+
 Please read and follow the terms of service for these APIs, they are so awesome and useful and we're all really lucky to have them. The rates for free access are generous. For those services that don't have specific rate limits respect and preserve them for all to share.

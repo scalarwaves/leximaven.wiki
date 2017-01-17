@@ -5,6 +5,14 @@ Leximaven is a command line tool for fetching information about words. It pretty
 
 ### Table of Contents
 
+-   [Project Status](https://github.com/drawnepicenter/leximaven/blob/master/README.md#leximaven)
+-   [Introduction](https://github.com/drawnepicenter/leximaven/blob/master/README.md#introduction)
+-   [Installation](https://github.com/drawnepicenter/leximaven/blob/master/README.md#installation)
+-   [Usage](https://github.com/drawnepicenter/leximaven/blob/master/README.md#usage)
+-   [Resources](https://github.com/drawnepicenter/leximaven/blob/master/README.md#resources)
+-   [Contributing](https://github.com/drawnepicenter/leximaven/blob/master/CONTRIBUTING.md)
+-   [Gratitude](https://github.com/drawnepicenter/leximaven/blob/master/README.md#graditude)
+-   [Extras](https://github.com/drawnepicenter/leximaven/blob/master/README.md#extras)
 -   [Acronyms](#acronyms)
 -   [Anagrams](#anagrams)
 -   [Completion](#completion)

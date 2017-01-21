@@ -1,7 +1,7 @@
 
-## Leximaven
+## leximaven
 
-Leximaven is a command line tool for fetching information about words. It pretty prints the results in the terminal, and it can also export the results to [CSON](https://github.com/bevry/cson), JSON, [noon](https://github.com/monsterkodi/noon), Plist, XML, and YAML.
+leximaven is a command line tool for fetching information about words. It pretty prints the results in the terminal, and it can also export the results to [CSON](https://github.com/bevry/cson), JSON, [noon](https://github.com/monsterkodi/noon), Plist, XML, and YAML.
 
 ### Table of Contents
 
@@ -28,7 +28,7 @@ Leximaven is a command line tool for fetching information about words. It pretty
 -   [Defaults](#defaults)
 -   [Engine](#engine)
 -   [Frequently (or Never) Asked Questions](#frequently-or-never-asked-questions)
-    -   [What is Leximaven?](#what-is-leximaven)
+    -   [What is leximaven?](#what-is-leximaven)
     -   [What is Lyracyst?](#what-is-lyracyst)
     -   [What is noon?](#what-is-noon)
     -   [Why Node.js?](#why-nodejs)
@@ -46,19 +46,19 @@ Leximaven is a command line tool for fetching information about words. It pretty
 
 ### Acronyms
 
-Leximaven command: **acronym**, **ac**
+leximaven command: **acronym**, **ac**
 
 [Silmaril's Acronym Server](http://acronyms.silmaril.ie/#about) began as an email service in 1987. Since then it has helped people know acronyms in one form or another. See their [documentation](http://acronyms.silmaril.ie/#api) for the XML API.
 
 ### Anagrams
 
-Leximaven command: **anagram**, **an**
+leximaven command: **anagram**, **an**
 
 Wordsmith's [anagram generator](http://www.wordsmith.org/anagram/advanced.html) is one of the best. It's been around forever and it is rock solid. Here's Wordsmith's own [tips for finding great anagrams](http://wordsmith.org/anagram/tips.html), and [practical uses of anagrams](http://wordsmith.org/anagram/practical.html).
 
 ### Completion
 
-Leximaven command: **completion**, **comp**
+leximaven command: **completion**, **comp**
 
 #### Bash instructions
 
@@ -74,15 +74,15 @@ Now run `leximaven comp >> ~/.zshrc` and `source ~/.zshrc`.
 
 ### Configuration
 
-Leximaven command: **configuration**, **config**, **conf**
+leximaven command: **configuration**, **config**, **conf**
 
-Leximaven subcommands:
+leximaven subcommands:
 
 -   **init** - Creates configuration file in home directory (~/.leximaven.noon)
 -   **get** - Gets a value for a given key. Accepts dot notation for nested values.
 -   **set** - Sets a given key to a given value. Accepts dot notation for nested values.
 
-Leximaven can get and set values in the configuration file once it's been initialized. Leximaven uses the [dotty](https://github.com/deoxxa/dotty) library to allow dot notation for nested values. See the [FAQ](#frequently-or-never-asked-questions) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
+leximaven can get and set values in the configuration file once it's been initialized. leximaven uses the [dotty](https://github.com/deoxxa/dotty) library to allow dot notation for nested values. See the [FAQ](#frequently-or-never-asked-questions) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
 
 #### Examples
 
@@ -106,9 +106,9 @@ Refer to the [noon](https://github.com/monsterkodi/noon) syntax guide. When edit
 
 ### Datamuse
 
-Leximaven command: **datamuse**, **dmuse**, **dm**
+leximaven command: **datamuse**, **dmuse**, **dm**
 
-Leximaven subcommands:
+leximaven subcommands:
 
 -   **get** Datamuse query
 -   **info** Datamuse metrics and API usage
@@ -158,7 +158,7 @@ In the above table, the first four parameters (**ml, sl, sp, rel\_[code]**) can 
 
 -   The flags and their short forms are carefully chosen to avoid conflicts with _that specific command's other flags_. Another command may use different short forms for disambiguation. For example, most commands use the short form -l/m for --limit/max. Now compare the anagram command, which has **four** long options that start with 'l', and **three** that start with 'm'.
 -   The three options that are considered 'global' and are always the same are --force (-f), --out (-o), and --save (-s). Output format is determined automatically by the extension of the outfile.
--   Leximaven tries to have sensible defaults so that you can get interesting results without having to use flags. Most of the time you can just run the command with a query.
+-   leximaven tries to have sensible defaults so that you can get interesting results without having to use flags. Most of the time you can just run the command with a query.
 -   Using the -h/--help flag with a command will also list default values for each flag.
 -   Mostly CLI defaults are based on the API's defaults. In a few cases (like the WLMI option for Wordnik's bi-gram phrases) I based the default on my experimentation with the API.
 -   The **date** section of Datamuse, Onelook, Rhymebrain, and Wordnik is hardcoded defaults used for rate-limiting.
@@ -175,17 +175,17 @@ In the above table, the first four parameters (**ml, sl, sp, rel\_[code]**) can 
 
 ### Frequently (or Never) Asked Questions
 
-#### What is Leximaven?
+#### What is leximaven?
 
-Leximaven is a command-line tool that fetches information about words and pretty-prints the results in your terminal. It is based on Lyracyst which I released under my other pseudonym [weirdpercent](https://github.com/weirdpercent).
+leximaven is a command-line tool that fetches information about words and pretty-prints the results in your terminal. It is based on Lyracyst which I released under my other pseudonym [weirdpercent](https://github.com/weirdpercent).
 
 #### What is Lyracyst?
 
-[Lyracyst](https://github.com/weirdpercent/lyracyst) is a similar tool written in Ruby and is no longer maintained. I've wanted a Javascript version for awhile, and Leximaven is the result. It has features never before seen in Lyracyst and is generally more robust.
+[Lyracyst](https://github.com/weirdpercent/lyracyst) is a similar tool written in Ruby and is no longer maintained. I've wanted a Javascript version for awhile, and leximaven is the result. It has features never before seen in Lyracyst and is generally more robust.
 
 #### What is noon?
 
-[noon](https://github.com/monsterkodi/noon), or 'nother ordinary object notation, is a human-readable data format created by [monsterkodi](https://github.com/monsterkodi). Despite noon being very new, I decided to use it for Leximaven's configuration file because it is incredibly terse, even more so than [hjson](http://hjson.org) and [cson](https://github.com/bevry/cson). This is me supporting a young project that I would like to see get wider recognition. It also makes it dead simple to load and save cson, json, plist, and yaml.
+[noon](https://github.com/monsterkodi/noon), or 'nother ordinary object notation, is a human-readable data format created by [monsterkodi](https://github.com/monsterkodi). Despite noon being very new, I decided to use it for leximaven's configuration file because it is incredibly terse, even more so than [hjson](http://hjson.org) and [cson](https://github.com/bevry/cson). This is me supporting a young project that I would like to see get wider recognition. It also makes it dead simple to load and save cson, json, plist, and yaml.
 
 #### Why Node.js?
 
@@ -221,7 +221,7 @@ I am a leximaven, a lover of words. I do a lot of writing and I wanted a tool fo
 
 ### New APIs
 
-Adding new APIs to Leximaven is pretty straightforward. Look at the docs for [yargs](https://github.com/yargs/yargs) to understand the module format. Urban Dictionary has the simplest API, so it's a good example of how to implement a new module.
+Adding new APIs to leximaven is pretty straightforward. Look at the docs for [yargs](https://github.com/yargs/yargs) to understand the module format. Urban Dictionary has the simplest API, so it's a good example of how to implement a new module.
 
 -   [urban.js](https://github.com/drawnepicenter/leximaven/blob/master/src/cmds/urban.js)
 
@@ -243,11 +243,11 @@ As a more complete example, here is the Datamuse module:
 
 ### Onelook
 
-Leximaven command: **onelook**, **one**, **ol**
+leximaven command: **onelook**, **one**, **ol**
 
 [Onelook](http://www.onelook.com/?c=faq) offers an XML API for basic search features. Onelook is good for definitions and quick searches, use [Datamuse](#datamuse) (which powers Onelook) when you need more control. Requests are limited to 10,000/day.
 
-Leximaven fetches definitions, phrases, related words, and optionally resource links (verbose).
+leximaven fetches definitions, phrases, related words, and optionally resource links (verbose).
 
 ### Rate limiting
 
@@ -258,7 +258,7 @@ Rate limits are as follows:
 -   Rhymebrain - 350/hour
 -   Wordnik - 15,000/hour
 
-For these services, Leximaven automatically handles these limits through the hardcoded **date** section of the config file. Timestamps are initialized during **config init**. In addition to notifying you of the remaining requests and each reset, an error will be thrown if:
+For these services, leximaven automatically handles these limits through the hardcoded **date** section of the config file. Timestamps are initialized during **config init**. In addition to notifying you of the remaining requests and each reset, an error will be thrown if:
 
 -   Attempting to set these values with **config set**
 -   Using a command when limit has been reached
@@ -269,37 +269,37 @@ Please read and follow the terms of service for these APIs, they are so awesome 
 
 ### Rhymebrain
 
-Leximaven command: **rhymebrain**, **rbrain**, **rb**
+leximaven command: **rhymebrain**, **rbrain**, **rb**
 
-Leximaven subcommands:
+leximaven subcommands:
 
 -   **combine**, **comb**, **portmanteau** (combine/portmanteau)
 -   **info** (word info)
 -   **rhyme**, **rh** (rhymes)
 
-Leximaven consumes the [Rhymebrain.com](http://rhymebrain.com/api.html) JSON API to fetch rhymes, word info, and portmanteaus. ISO 639-1 [Language Codes](http://www.loc.gov/standards/iso639-2/php/English_list.php) are needed for Rhymebrain functions. Requests are limited to 350/hour.
+leximaven consumes the [Rhymebrain.com](http://rhymebrain.com/api.html) JSON API to fetch rhymes, word info, and portmanteaus. ISO 639-1 [Language Codes](http://www.loc.gov/standards/iso639-2/php/English_list.php) are needed for Rhymebrain functions. Requests are limited to 350/hour.
 
 The offensive word flag is **_not_** set for some words that are quite widely considered offensive (bitch, shit, etc.). This flag is colored **red**, the other two are white.
 
 ### Themes
 
-Leximaven command: **list**, **ls**, **themes**
+leximaven command: **list**, **ls**, **themes**
 
-Leximaven has a theme system that is accessible through the configuration file setting `theme` and the `themes` directory. Theme files are in [noon](https://github.com/mosterkodi/noon) format and use dot notation to store the [chalk](https://github.com/chalk/chalk) styles.
+leximaven has a theme system that is accessible through the configuration file setting `theme` and the `themes` directory. Theme files are in [noon](https://github.com/mosterkodi/noon) format and use dot notation to store the [chalk](https://github.com/chalk/chalk) styles.
 
 When printing data to the console, themes follow this order: `prefix->label->suffix->connector->content`. The label function also takes a direction, 'right' or 'down'. 'Right' prints everything on one line, whereas 'down' prints the connector and content on the line below.
 
 ### Urban Dictionary
 
-Leximaven command: **urban**, **urb**, **slang**
+leximaven command: **urban**, **urb**, **slang**
 
-Leximaven consumes [Urban Dictionary](http://www.urbandictionary.com)'s unofficial JSON API to provide slang and colloquialisms. Because it's an _urban_ dictionary it should go without saying, but this site is frequently vulgar.
+leximaven consumes [Urban Dictionary](http://www.urbandictionary.com)'s unofficial JSON API to provide slang and colloquialisms. Because it's an _urban_ dictionary it should go without saying, but this site is frequently vulgar.
 
 ### Wordmap
 
-Leximaven command: **wordmap**, **map**, **wm**
+leximaven command: **wordmap**, **map**, **wm**
 
-Printing the output of each Leximaven command in succession is a feature I call wordmaps. The command `leximaven wordmap ubiquity` will get acronyms, anagrams, definitions, etymologies, examples, hyphenation, info, portmanteaus, pronunciations, related words, rhymes, and urban definitions for the word "ubiquity" all at once. For simplicity's sake, the wordmap command does not serialize the data to file. If you want your results serialized, make a simple shell script like the following:
+Printing the output of each leximaven command in succession is a feature I call wordmaps. The command `leximaven wordmap ubiquity` will get acronyms, anagrams, definitions, etymologies, examples, hyphenation, info, portmanteaus, pronunciations, related words, rhymes, and urban definitions for the word "ubiquity" all at once. For simplicity's sake, the wordmap command does not serialize the data to file. If you want your results serialized, make a simple shell script like the following:
 
 ```shell
 #!/bin/bash
@@ -325,9 +325,9 @@ Then run it like this: `sh noon.sh ubiquity`
 
 ### Wordnik
 
-Leximaven command: **wordnik**, **wnik**, **wn**
+leximaven command: **wordnik**, **wnik**, **wn**
 
-Leximaven subcommands:
+leximaven subcommands:
 
 -   **define**, **def** (definitions)
 -   **example**, **ex** (examples)

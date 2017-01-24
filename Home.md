@@ -8,6 +8,8 @@ leximaven is a command line tool for fetching information about words. It pretty
 -   [Introduction](https://github.com/drawnepicenter/leximaven/blob/master/README.md#introduction)
 -   [Platform](https://github.com/drawnepicenter/leximaven/blob/master/README.md#platform)
 -   [Installation](https://github.com/drawnepicenter/leximaven/blob/master/README.md#installation)
+    -   [Linux installation](https://github.com/drawnepicenter/leximaven/blob/master/README.md#linux-installation)
+    -   [Windows installation](https://github.com/drawnepicenter/leximaven/blob/master/README.md#windows-installation)
 -   [Usage](https://github.com/drawnepicenter/leximaven/blob/master/README.md#usage)
 -   [Resources](https://github.com/drawnepicenter/leximaven/blob/master/README.md#resources)
 -   [Contributing](https://github.com/drawnepicenter/leximaven/blob/master/CONTRIBUTING.md)

@@ -84,7 +84,7 @@ leximaven subcommands:
 -   **get** - Gets a value for a given key. Accepts dot notation for nested values.
 -   **set** - Sets a given key to a given value. Accepts dot notation for nested values.
 
-leximaven can get and set values in the configuration file once it's been initialized. leximaven uses the [dotty](https://github.com/deoxxa/dotty) library to allow dot notation for nested values. See the [FAQ](#frequently-or-never-asked-questions) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
+leximaven can get and set values in the configuration file once it's been initialized. leximaven uses the [dot-prop](https://github.com/sindresorhus/dot-prop) library to allow dot notation for nested values. See the [FAQ](#frequently-or-never-asked-questions) for why I chose [noon](https://github.com/monsterkodi/noon) for the configuration file format.
 
 ### Examples
 
